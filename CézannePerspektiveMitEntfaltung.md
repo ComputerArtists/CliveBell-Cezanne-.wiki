@@ -9,6 +9,12 @@ Dieses Werk verbindet die analytische Konstruktion des Meisters mit der unendlic
 
 Cezanne:
 
+[Paul Cézanne - Kunstlinks](https://www.kunstlinks.de/referate/cezanne2.pdf)
+
+[Cézanne-Erlebnisse bei Rainer Maria Rilke und Peter Handke ...](https://d-nb.info/1184813922/34)
+
+[Paul Cèzanne, the Basel sketchbooks - MoMA](https://assets.moma.org/documents/moma_catalogue_2154_300295387.pdf)
+
 Ein Punkt Perspektive:
 
 [SCHLÜSSEL III PERSPEKTIVEN - dpunkt.verlag](https://www.assets.dpunkt.de/leseproben/13076/4_Perspektiven%20(Auszug).pdf)
