@@ -12,7 +12,7 @@ Die Szene zeigt ein klassisches Motiv: Äpfel und Birnen, eine Flasche/Vase, ein
 
 Die Oberflächen wirken pastos durch Noise-basierte Texturen oder Vertex-Displacement, die Farben bleiben in der warmen, erdigen Cézanne-Palette. Das Ergebnis ist eine meditative 3D-Animation, die analytische Konstruktion mit lebendiger Bewegung verbindet.
 
-### 2. Cézanne Patchwork / Gitter-Struktur (`cezanne_patchwork.pde`)
+### 2. [Cézanne Patchwork / Gitter-Struktur](CézannePatchworkGitter-Struktur) (`cezanne_patchwork.pde`)
 
 Eine abstrakte Hommage an Cézannes späte „constructive stroke“-Technik – die Bildfläche wird in lauter kleine Farbflächen (patches) zerlegt.
 
