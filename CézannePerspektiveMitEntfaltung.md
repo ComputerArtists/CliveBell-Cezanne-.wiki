@@ -1,0 +1,8 @@
+### Cézanne Perspektive mit Entfaltung
+
+Paul Cézanne (1839–1906) revolutionierte die Malerei, indem er die starre Ein-Punkt-Perspektive der Tradition aufbrach und stattdessen mehrere Blickwinkel gleichzeitig in einem Bild vereinte. In seinen berühmten Stillleben – etwa mit Äpfeln, Birnen, einer Tischdecke und einer Flasche – scheint der Betrachter den Tisch mal von oben, mal von der Seite und mal von vorne zu sehen. Diese „Entfaltung“ der Formen schafft eine faszinierende Spannung: Die Objekte wirken stabil und doch in ständiger Bewegung, als würden sie sich dem Blick des Betrachters entziehen und neu zusammensetzen.
+
+Das Processing-Skript **Cézanne Perspektive mit Entfaltung** übersetzt genau diese Idee in generative, animierte Kunst:  
+Ein klassisches Stillleben entsteht aus pastosen, kantigen Pinselstrichen in Cézannes warmer, erdiger Palette. Über die Zeit „entfaltet“ sich die Komposition langsam – die Perspektiven gleiten sanft ineinander über, als würde man sich um den Tisch herumbewegen. Die Formen bleiben erkennbar, verzerren sich jedoch subtil, während Licht und Farbe leicht „atmen“. Das Ergebnis ist eine meditative, lebendige Hommage an Cézanne, die nie statisch wird und den Betrachter immer wieder neu in die Tiefe des Bildes zieht.
+
+Dieses Werk verbindet die analytische Konstruktion des Meisters mit der unendlichen Variabilität des Codes – ein digitales Stillleben, das sich selbst immer wieder neu erfindet. 🍎🖌️
