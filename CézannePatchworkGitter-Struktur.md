@@ -29,3 +29,5 @@ Das Skript **Cézanne Patchwork** übersetzt genau diese Technik in eine generat
 Das Ergebnis ist eine beruhigende, meditative Animation – ein abstraktes, digitales Gemälde, das die konstruktive Kraft von Cézannes Pinselstrichen spürbar macht. Aus der Struktur des Gitters entsteht lebendige Malerei, die sich ständig subtil verändert, ohne je unruhig zu wirken. Ein perfektes Beispiel dafür, wie aus einfachen Regeln und Algorithmen eine tief empfundene künstlerische Wirkung entstehen kann.
 
 🖼️🔲
+
+Cezanne:
