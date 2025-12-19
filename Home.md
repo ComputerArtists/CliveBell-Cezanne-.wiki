@@ -4,7 +4,7 @@ Zwei Processing-Skripte, die die Malweise von Paul Cézanne auf unterschiedliche
 
 ## Die zwei Skripte
 
-### 1. Cézanne Perspektive mit Entfaltung (`cezanne_unfolded.pde`)
+### 1. [Cézanne Perspektive mit Entfaltung](CézannePerspektiveMitEntfaltung) (`cezanne_multiple_perspectives.pde`)
 
 Ein digitales Stillleben aus einfachen 3D-Primitiven (Spheres, Boxes, Cylinders), das Cézannes berühmte Mehrfachperspektive nachahmt.
 
