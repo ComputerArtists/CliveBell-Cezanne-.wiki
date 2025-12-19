@@ -6,27 +6,20 @@ Zwei generative Kunstwerke in **Processing**, inspiriert von Paul Cézanne: Die 
 
 ## Die zwei Skripte
 
-### 1. [Cézanne Perspektive mit Entfaltung](CézannePerspektiveMitEntfaltung) (`cezanne_unfolded.pde`)
+### 1. [Cézanne Perspektive mit Entfaltung](CézannePerspektiveMitEntfaltung) (`cezanne_multiperspectives.pde`)
 Ein klassisches Stillleben (Äpfel, Birnen, Tisch, Flasche), das Cézannes berühmte Mehrfachperspektive nachahmt.  
 - Objekte werden gleichzeitig aus mehreren Blickwinkeln dargestellt (oben, vorne, seitlich)  
 - Langsame „Entfaltung“ über die Zeit – die Perspektiven verschieben sich sanft, als würde man um den Tisch herumgehen  
 - Pastose, kantige Pinselstriche mit Noise und Rotation  
 - Farben „atmen“ leicht durch subtile Helligkeits- und Sättigungsänderungen  
 
-### 2. Cézanne Gitter-Struktur (`cezanne_grid.pde`)
+### 2. [Cézanne Gitter-Struktur](CézanneGitter-Struktur) (`cezanne_patchwork.pde`)
 Eine geometrische Dekonstruktion eines Stilllebens:  
 - Das Bild wird in ein Gitter aus kleinen Flächen zerlegt  
 - Jede Zelle erhält individuelle pastose Striche und Farbtöne  
 - Farben und Licht wandern langsam über das Gitter  
 - Leichte Verzerrungen verhindern sterile Perfektion  
 - Meditative, fast kubistische Wirkung
-
-<grok-card data-id="1db1c7" data-type="image_card"></grok-card>
-
-
-
-<grok-card data-id="c866e6" data-type="image_card"></grok-card>
-
 
 ## Features (gemeinsam)
 - Authentische Cézanne-Palette (erdige Rottöne, Grün, Blau, Ocker, Violett)
