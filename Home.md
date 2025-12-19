@@ -6,7 +6,7 @@ Zwei generative Kunstwerke in **Processing**, inspiriert von Paul Cézanne: Die 
 
 ## Die zwei Skripte
 
-### 1. Cézanne Perspektive mit Entfaltung (`cezanne_unfolded.pde`)
+### 1. [Cézanne Perspektive mit Entfaltung](CézannePerspektiveMitEntfaltung) (`cezanne_unfolded.pde`)
 Ein klassisches Stillleben (Äpfel, Birnen, Tisch, Flasche), das Cézannes berühmte Mehrfachperspektive nachahmt.  
 - Objekte werden gleichzeitig aus mehreren Blickwinkeln dargestellt (oben, vorne, seitlich)  
 - Langsame „Entfaltung“ über die Zeit – die Perspektiven verschieben sich sanft, als würde man um den Tisch herumgehen  
@@ -59,6 +59,3 @@ color[] palette = {...};       // Cézanne-Farbpalette
 float brushSize = 12;          // Strichgröße
 int gridSize = 30;             // Nur Grid-Version: Gitterauflösung
 float unfoldSpeed = 0.0005;    // Nur Unfolded: Geschwindigkeit der Entfaltung
-
-``
-[text](url)
